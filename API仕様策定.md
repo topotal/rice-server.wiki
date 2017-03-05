@@ -1,4 +1,4 @@
-## GET /api/v1/users/
+## GET /api/v1/users
 
 ### response
 
@@ -19,7 +19,37 @@
 - updated_at
 
 
-## GET /api/v1/brands/
+## GET /api/v1/user_profiles/:id
+
+### response
+
+- id
+- screen_name
+- description
+- icon_path
+- created_at
+- updated_at
+
+
+## PATCH /api/v1/user_profiles/:id
+
+### request
+
+- screen_name
+- description
+- icon_content
+
+### response
+
+- id
+- screen_name
+- description
+- icon_path
+- created_at
+- updated_at
+
+
+## GET /api/v1/brands
 
 ### response
 
@@ -44,7 +74,7 @@
 - updated_at
 
 
-## POST /api/v1/brands/
+## POST /api/v1/brands
 
 ### request
 
@@ -54,7 +84,7 @@
 - updated_at
 
 
-## GET /api/v1/cooks/
+## GET /api/v1/cooks
 
 ### request
 
@@ -93,7 +123,7 @@
 - updated_at
 
 
-## POST /api/v1/cooks/
+## POST /api/v1/cooks
 
 ### request
 
