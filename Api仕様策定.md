@@ -8,10 +8,36 @@
   - created_at
   - updated_at
 
+
 ## GET /api/v1/users/:id
+
+### response
 
 - id
 - name
+- created_at
+- updated_at
+
+
+## GET /api/v1/brands/
+
+### response
+
+- []
+  - id
+  - name
+  - created_at
+  - updated_at
+
+
+## GET /api/v1/brands/:id
+
+### response
+
+- id
+- name
+- thumbnail_path
+- image_path
 - created_at
 - updated_at
 
