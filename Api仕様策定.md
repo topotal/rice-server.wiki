@@ -1,31 +1,83 @@
-## GET /api/v1/cook/
+## GET /api/v1/users/
 
-### リクエスト
+### response
+
+- []
+  - id
+  - name
+  - created_at
+  - updated_at
+
+## GET /api/v1/users/:id
+
+- id
+- name
+- created_at
+- updated_at
+
+## GET /api/v1/cooks/
+
+### request
 
 - user_id
 
-### レスポンス
+### response
 
 - []
   - id
   - image
   - rate
   - comment
+  - brand_id
+  - timeline[]
+    - seconds
+    - step_type
   - published
   - created_at
   - updated_at
 
 
-## GET /api/v1/cook/:id
+## GET /api/v1/cooks/:id
 
-### レスポンス
+### response
+
 - id
 - image
 - rate
 - comment
+- brand_id
+- timeline[]
+  - seconds
+  - step_type
 - published
 - created_at
 - updated_at
 
 
+## POST /api/v1/cooks/
+
+### request
+
+- image
+- rate
+- comment
+- brand_id
+- timeline[]
+  - seconds
+  - step_type
+- published
+
+### response
+
+- id
+- image
+- rate
+- comment
+- brand_id
+- timeline[]
+  - seconds
+  - step_type
+- published
+- created_at
+- updated_at
 
