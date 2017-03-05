@@ -41,6 +41,17 @@
 - created_at
 - updated_at
 
+
+## POST /api/v1/brands/
+
+### request
+
+- name
+- image_content
+- created_at
+- updated_at
+
+
 ## GET /api/v1/cooks/
 
 ### request
