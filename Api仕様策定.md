@@ -26,6 +26,8 @@
 - []
   - id
   - name
+  - thumbnail_path
+  - image_path
   - created_at
   - updated_at
 
