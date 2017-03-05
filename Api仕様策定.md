@@ -1,8 +1,31 @@
-GET /api/v1/cook
+## GET /api/v1/cook/
 
+### リクエスト
+
+- user_id
+
+### レスポンス
+
+- []
+  - id
+  - image
+  - rate
+  - comment
+  - published
+  - created_at
+  - updated_at
+
+
+## GET /api/v1/cook/:id
+
+### レスポンス
 - id
-- サムネイルURL
-- 評価
-- コメント
+- image
+- rate
+- comment
+- published
 - created_at
 - updated_at
+
+
+
